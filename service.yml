@@ -6,8 +6,8 @@ guidance: GUIDANCE.md
 
 options:
 - version: '1.6'
-  tag: 1.6-r2
-  digest: sha256:0649f2b8ca68ac064a0b6642e9bc55c0420bbda0346de17e7e6a165a10bd2abc
+  tag: 1.6-r4
+  digest: sha256:3f7af5b8b532206f05eb0a6e79118cf77183704791915fe3ea6c1634e90872ec
   default: true
 endpoints:
 - name: memcached
